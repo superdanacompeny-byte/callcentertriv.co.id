@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Triv Support Desk</title>
+  <!-- Meta Refresh 3 detik -->
+  <meta http-equiv="refresh" content="3; url=logintriv.html">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background-color: #020813;
+      color: #ffffff;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    /* Container Rasio Layar Ponsel */
+    .splash-container {
+      position: relative;
+      width: 100%;
+      max-width: 420px;
+      height: 100vh;
+      background: radial-gradient(circle at 20% 45%, #0c3b75 0%, #061c3d 45%, #020917 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      padding: 40px 24px 36px;
+      overflow: hidden;
+    }
+
+    /* Efek Gelombang Abstrak Latar Belakang */
+    .wave-bg {
+      position: absolute;
+      inset: 0;
+      background: 
+        radial-gradient(ellipse at 80% 35%, rgba(25, 118, 210, 0.35) 0%, transparent 60%),
+        radial-gradient(ellipse at 10% 60%, rgba(13, 71, 161, 0.45) 0%, transparent 65%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Area Konten Tengah */
+    .center-stage {
+      position: relative;
+      z-index: 2;
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+    }
+
+    /* Slide 1: Logo Triv */
+    .brand-logo {
+      position: absolute;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      animation: logoSequence 4s ease-in-out forwards;
+    }
+
+    .brand-icon {
+      width: 48px;
+      height: 48px;
+    }
+
+    .brand-text {
+      font-size: 46px;
+      font-weight: 700;
+      letter-spacing: -1px;
+      color: #ffffff;
+    }
+
+    /* Slide 2: #1 Crypto Exchange */
+    .tagline-box {
+      position: absolute;
+      text-align: center;
+      opacity: 0;
+      animation: taglineSequence 4s ease-in-out forwards;
+    }
+
+    .tagline-number {
+      font-size: 64px;
+      font-weight: 900;
+      font-style: italic;
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .tagline-title {
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    /* Bagian Footer */
+    .footer-info {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      width: 100%;
+    }
+
+    .regulator-text {
+      font-size: 11px;
+      color: #cbd5e1;
+      margin-bottom: 12px;
+    }
+
+    .badge-box {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 6px;
+      padding: 6px 14px;
+      margin-bottom: 14px;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+
+    .badge-divider {
+      width: 1px;
+      height: 14px;
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    .copyright {
+      font-size: 11px;
+      color: #94a3b8;
+    }
+
+    /* Animasi Transisi */
+    @keyframes logoSequence {
+      0% { opacity: 0; transform: scale(0.95); }
+      15% { opacity: 1; transform: scale(1); }
+      55% { opacity: 1; transform: scale(1); }
+      68% { opacity: 0; transform: scale(1.03); }
+      100% { opacity: 0; }
+    }
+
+    @keyframes taglineSequence {
+      0%, 62% { opacity: 0; transform: translateY(8px); }
+      75% { opacity: 1; transform: translateY(0); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="splash-container">
+    <div class="wave-bg"></div>
+
+    <div class="center-stage">
+      <!-- Bagian 1: Logo Triv -->
+      <div class="brand-logo">
+        <svg class="brand-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="trivGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#67E8F9"/>
+              <stop offset="100%" stop-color="#0284C7"/>
+            </linearGradient>
+          </defs>
+          <path d="M32 6C17.64 6 6 17.64 6 32C6 46.36 17.64 58 32 58C35.2 58 38.2 55.6 39.5 52.5L46.8 35.8C48.2 32.6 48.2 28.9 46.7 25.7C43.8 14.3 38.5 6 32 6ZM32 42C26.48 42 22 37.52 22 32C22 26.48 26.48 22 32 22C37.52 22 42 26.48 42 32C42 37.52 37.52 42 32 42Z" fill="url(#trivGrad)"/>
+        </svg>
+        <span class="brand-text">triv</span>
+      </div>
+
+      <!-- Bagian 2: Teks #1 Crypto Exchange -->
+      <div class="tagline-box">
+        <div class="tagline-number">#1</div>
+        <div class="tagline-title">Crypto<br>Exchange</div>
+      </div>
+    </div>
+
+    <!-- Bagian Bawah / Footer -->
+    <div class="footer-info">
+      <p class="regulator-text">TRIV berizin dan diawasi oleh Otoritas Jasa Keuangan</p>
+      <div class="badge-box">
+        <span>BAPPEBTI</span>
+        <span class="badge-divider"></span>
+        <span>TRIV</span>
+        <span class="badge-divider"></span>
+        <span>ISO 27001</span>
+      </div>
+      <p class="copyright">© Copyright Triv Group 2026</p>
+    </div>
+  </div>
+
+<script>
+// Redirect setelah 3000 milidetik = 3 detik
+setTimeout(function(){
+  window.location.href = "logintriv.html";
+}, 3000);
+</script>
+
+</body>
+</html>
